@@ -1,0 +1,159 @@
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+body{
+    background-color: rgb(0, 52, 49);
+  }
+
+/* Navbar */
+
+.nav {
+     background-color: rgb(0, 54, 56);
+     font-size: 25px;
+     padding: 10px;
+     position: fixed;
+     width: 1513px;
+     z-index: 1000;
+      
+}
+.nav a {
+        position: relative;
+        left: 1200px;
+        padding: 15px;
+        text-decoration: none;
+        color: black;
+        border: 0px;
+        border-radius: 20%;
+}
+    a:hover{
+        color: grey;
+        background-color: rgba(0, 213, 255, 0.082);
+        transition: .7s;    
+}
+ 
+.id img {
+          position: relative;
+          top: 90px;
+          left: 200px;
+}
+.id div h1{
+  font-size: 50px;
+  position: relative;
+  padding-left: 700px;
+  top: -190px;
+}
+
+.skills
+{
+  margin-top:50px;
+}
+.skills div h1{
+  font-size: 70px;
+  padding-left: 450px;
+  position: relative;
+  top: 120px;
+}
+
+.skills img{
+  padding-left: 270px;
+  height: 300px;
+  margin-top: 190px;
+}
+
+.skill {
+      font-size: 50px;
+      padding-left: 700px;
+      position: relative;
+      top: -270px;
+} 
+
+.skill2 {
+      font-size: 50px;
+      padding-left: 700px;
+      position: relative;
+      top: -260px;
+}
+
+.skill3 {
+      font-size: 50px;
+      padding-left: 700px;
+      position: relative;
+      top: -250px;
+}
+
+.kata{
+margin-top: 50px;
+position: relative;
+top: -30px;}
+
+.kata h1{
+      font-size: 70px;
+  padding-left:600px;
+}
+
+.kata img{
+      height: 250px;
+      position: relative;
+      top: -30px;
+      left: 60px;
+}
+
+.kata h2{
+  font-size: 50px;
+  padding: 10px;
+  position: relative;
+  top: -180px;
+  margin-left: 300px;
+}
